@@ -1,9 +1,9 @@
 const CACHE_NAME = 'mycoach-v1';
 const STATIC_ASSETS = [
-  '/',
-  '/index.html',
-  '/manifest.json',
-  '/logo.svg'
+  './',
+  'index.html',
+  'manifest.json',
+  'logo.svg'
 ];
 
 // Install Event: cache static resources
