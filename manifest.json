@@ -1,0 +1,18 @@
+{
+  "name": "MyCoach Fitness & Nutrition",
+  "short_name": "MyCoach",
+  "description": "Mobile-first local-first PWA for fitness and nutrition tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#EDE9E1",
+  "theme_color": "#041e3e",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
