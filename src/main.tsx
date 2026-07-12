@@ -6,7 +6,7 @@ import App from './App.tsx'
 // Register Service Worker for offline PWA capabilities
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js')
+    navigator.serviceWorker.register(import.meta.env.BASE_URL + 'sw.js')
       .then(reg => {
         console.log('Service Worker registered with scope: ', reg.scope);
       })
