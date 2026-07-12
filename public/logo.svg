@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#041e3e" />
+      <stop offset="100%" stop-color="#7cacc0" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  
+  <!-- Barbells intertwined with Heart -->
+  <g transform="translate(0, 10)">
+    <!-- Heart outline -->
+    <path 
+      d="M256,140 C220,100 150,100 110,140 C70,180 70,260 110,300 L256,420 L402,300 C442,260 442,180 402,140 C362,100 292,100 256,140 Z" 
+      fill="none" 
+      stroke="#EDE9E1" 
+      stroke-width="32" 
+      stroke-linecap="round" 
+      stroke-linejoin="round" 
+    />
+    <!-- Barbell Shaft -->
+    <line 
+      x1="120" 
+      y1="256" 
+      x2="392" 
+      y2="256" 
+      stroke="#EDE9E1" 
+      stroke-width="24" 
+      stroke-linecap="round" 
+    />
+    <!-- Barbell Plates -->
+    <rect x="90" y="216" width="18" height="80" rx="6" fill="#EDE9E1" />
+    <rect x="70" y="226" width="12" height="60" rx="4" fill="#EDE9E1" />
+    <rect x="404" y="216" width="18" height="80" rx="6" fill="#EDE9E1" />
+    <rect x="430" y="226" width="12" height="60" rx="4" fill="#EDE9E1" />
+  </g>
+</svg>

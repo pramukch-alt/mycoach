@@ -1,0 +1,47 @@
+Fitness Management Platform
+│
+├── 01_Project
+│   ├── Vision & Goals.xlsx
+│   ├── Roadmap.xlsx
+│   └── Milestone.xlsx
+│
+├── 02_Requirements
+│   ├── Functional Requirement.xlsx
+│   ├── Non Functional.xlsx
+│   ├── User Story.xlsx
+│   └── Business Flow.pptx
+│
+├── 03_Database
+│   ├── Data Dictionary.xlsx
+│   ├── ER Diagram.drawio
+│   ├── Table Structure.xlsx
+│   └── Sample Data.xlsx
+│
+├── 04_UIUX
+│   ├── Mobile Wireframe.pptx
+│   ├── Desktop Wireframe.pptx
+│   ├── Design System.xlsx
+│   └── Color Palette.pptx
+│
+├── 05_MasterData
+│   ├── Exercise Master.xlsx
+│   ├── Muscle Master.xlsx
+│   ├── Equipment Master.xlsx
+│   ├── Food Master.xlsx
+│   └── Body Measurement.xlsx
+│
+├── 06_API
+│   ├── API List.xlsx
+│   ├── API Flow.pptx
+│   └── Authentication.xlsx
+│
+├── 07_Development
+│   ├── Sprint 1.xlsx
+│   ├── Sprint 2.xlsx
+│   ├── Bug List.xlsx
+│   └── Change Log.xlsx
+│
+└── 08_Dashboard
+    ├── KPI.xlsx
+    ├── Dashboard Layout.pptx
+    └── Analytics.xlsx

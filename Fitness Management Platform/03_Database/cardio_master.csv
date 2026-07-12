@@ -1,0 +1,13 @@
+Exercise ID,Exercise Name,Movement Type,Primary Target,Secondary Target,Equipment,Mechanics
+EX-0538,Running / Jogging,Cardio,Cardiovascular System,"Legs (Quads, Hamstrings, Calves)",Bodyweight / Treadmill,Continuous / Interval
+EX-0539,Sprinting,Cardio (HIIT),Cardiovascular System,"Legs (Glutes, Hamstrings), Core",Bodyweight,Anaerobic / Interval
+EX-0540,Cycling (Indoor/Outdoor),Cardio,Cardiovascular System,"Legs (Quadriceps, Glutes)",Bicycle / Stationary Bike,Continuous / Interval
+EX-0541,Rowing Machine (Ergometer),Cardio (Full Body),Cardiovascular System,"Back, Legs, Arms, Core",Rowing Machine,Continuous / Interval
+EX-0542,Jump Rope (Skipping),Cardio,Cardiovascular System,"Legs (Calves), Shoulders",Jump Rope,Continuous / Interval
+EX-0543,Elliptical Trainer,Cardio,Cardiovascular System,"Legs, Arms",Elliptical Machine,Continuous
+EX-0544,Stair Climber / Stairmaster,Cardio,Cardiovascular System,"Legs (Glutes, Quads, Calves)",Stair Machine,Continuous
+EX-0545,Swimming,Cardio (Full Body),Cardiovascular System,"Shoulders, Back, Core",Pool,Continuous
+EX-0546,Burpees,Cardio (HIIT),Cardiovascular System,"Full Body (Chest, Quads, Core)",Bodyweight,Interval / Plyometric
+EX-0547,Jumping Jacks,Cardio,Cardiovascular System,"Legs, Shoulders",Bodyweight,Continuous
+EX-0548,Mountain Climbers,Cardio (HIIT),Cardiovascular System,"Core, Shoulders, Hip Flexors",Bodyweight,Interval
+EX-0549,Battle Ropes,Cardio (HIIT),Cardiovascular System,"Shoulders, Arms, Core",Battle Ropes,Interval

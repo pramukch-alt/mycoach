@@ -1,0 +1,538 @@
+Exercise ID,Exercise Name,Movement Type,Primary Target,Secondary Target,Equipment,Mechanics
+EX-0001,Hanging Leg Raise,Compound,Abs,"Other, Legs",Bodyweight,Compound
+EX-0002,Back-Extension Bench Crunch,Isolation,Abs,-,Bodyweight,Isolation
+EX-0003,Band Crunch,Isolation,Abs,-,Resistance Band,Isolation
+EX-0004,Bent Knee Sit Ups,Isolation,Abs,-,Bodyweight,Isolation
+EX-0005,Bent-Knee Flat Bench Leg Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0006,Bent-Knee Hanging Leg Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0007,Bent-Knee Incline Board Leg Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0008,Bent-Knee Vertical Bench Leg Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0009,Broomstick Twist,Isolation,Abs,-,Bodyweight,Isolation
+EX-0010,Cable Crunch,Isolation,Abs,-,Cable,Isolation
+EX-0011,Cable Twist,Isolation,Abs,-,Cable,Isolation
+EX-0012,Crunch,Isolation,Abs,-,Bodyweight,Isolation
+EX-0013,Decline Bench Leg Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0014,Decline-Bench Crunch,Isolation,Abs,-,Bodyweight,Isolation
+EX-0015,Dumbbell Side Bend,Isolation,Abs,-,Dumbbell,Isolation
+EX-0016,Flat Bench Leg Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0017,Frog Crunch,Isolation,Abs,-,Bodyweight,Isolation
+EX-0018,Hip Thrust,Isolation,Abs,-,Bodyweight,Isolation
+EX-0019,Incline Board Leg Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0020,Incline Board Sit Ups,Isolation,Abs,-,Bodyweight,Isolation
+EX-0021,Incline Sit Ups,Isolation,Abs,-,Bodyweight,Isolation
+EX-0022,Knee Up,Isolation,Abs,-,Bodyweight,Isolation
+EX-0023,Kneeing Cable Crunch,Isolation,Abs,-,Cable,Isolation
+EX-0024,Leg Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0025,Lying Bent-leg Hip Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0026,Lying Cable Crunch,Isolation,Abs,-,Cable,Isolation
+EX-0027,Lying Side Crunch,Isolation,Abs,-,Bodyweight,Isolation
+EX-0028,Lying Straight-leg Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0029,Machine Crunch,Isolation,Abs,-,Machine,Isolation
+EX-0030,Medicine Ball Crunch,Isolation,Abs,-,Medicine Ball,Isolation
+EX-0031,Medicine Ball Twist,Isolation,Abs,-,Medicine Ball,Isolation
+EX-0032,Oblique Crunch,Isolation,Abs,-,Bodyweight,Isolation
+EX-0033,One Arm Cable Side Crunch,Isolation,Abs,-,Cable,Isolation
+EX-0034,Partner-Assisted Leg Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0035,Reverse Crunch,Isolation,Abs,-,Bodyweight,Isolation
+EX-0036,Reverse Crunch On Incline Bench,Isolation,Abs,-,Bodyweight,Isolation
+EX-0037,Reverse Trunk Twist,Isolation,Abs,-,Bodyweight,Isolation
+EX-0038,Roman Chair Sit Ups,Isolation,Abs,-,Bodyweight,Isolation
+EX-0039,Rope Crunch,Isolation,Abs,-,Bodyweight,Isolation
+EX-0040,Rope Pulldown Crunch,Isolation,Abs,-,Cable,Isolation
+EX-0041,Side Bend,Isolation,Abs,-,Bodyweight,Isolation
+EX-0042,Side Leg Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0043,Sit Ups,Isolation,Abs,-,Bodyweight,Isolation
+EX-0044,Standing Bent Over Twist,Isolation,Abs,-,Bodyweight,Isolation
+EX-0045,Straight Leg Raise with Hanging Bar,Isolation,Abs,-,Bodyweight,Isolation
+EX-0046,Straight Leg Raise with Supported Bench,Isolation,Abs,-,Bodyweight,Isolation
+EX-0047,Twist trunk On Plate,Isolation,Abs,-,Bodyweight,Isolation
+EX-0048,Twisting Crunches,Isolation,Abs,-,Bodyweight,Isolation
+EX-0049,V-Ups,Isolation,Abs,-,Bodyweight,Isolation
+EX-0050,Vertical Bench Knee Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0051,Vertical Bench Leg Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0052,W,Isolation,Abs,-,Bodyweight,Isolation
+EX-0053,Weighted Incline Sit Ups,Isolation,Abs,-,Bodyweight,Isolation
+EX-0054,eighted Hanging Bent-leg Hip Raise,Isolation,Abs,-,Bodyweight,Isolation
+EX-0055,Barbell Deadlift,Compound,Back,"Legs, Forearms",Barbell,Compound
+EX-0056,Barbell Row,Compound,Back,"Shoulder, Biceps",Barbell,Compound
+EX-0057,Barbell Row with Smith Machine,Compound,Back,-,Barbell,Compound
+EX-0058,Bent Over Two-Arm Long Bar Row,Compound,Back,-,Bodyweight,Compound
+EX-0059,Bent-Over Dumbbell Row,Compound,Back,"Shoulder, Biceps",Dumbbell,Compound
+EX-0060,Bent-over row,Compound,Back,-,Bodyweight,Compound
+EX-0061,Cable Row,Compound,Back,-,Cable,Compound
+EX-0062,Chin Up,Compound,Back,-,Bodyweight,Compound
+EX-0063,Chin Up Behind The Neck,Compound,Back,-,Bodyweight,Compound
+EX-0064,Chin Up with Assisted Chin Machine,Compound,Back,-,Machine,Compound
+EX-0065,Chin Up with Support Bar,Compound,Back,-,Bodyweight,Compound
+EX-0066,Chin Up with Weight,Compound,Back,-,Bodyweight,Compound
+EX-0067,Chin-Up,Compound,Back,"Shoulder, Biceps, Abs",Bodyweight,Compound
+EX-0068,Closed Grip Pull Up,Compound,Back,-,Bodyweight,Compound
+EX-0069,Deadlift,Compound,Back,-,Bodyweight,Compound
+EX-0070,Deadlift from Knee Height with Partial Rack,Compound,Back,-,Bodyweight,Compound
+EX-0071,Dumbbell Deadlift,Compound,Back,-,Dumbbell,Compound
+EX-0072,Dumbbell Row with Two-arm on Incline Bench-Palms Inward,Compound,Back,-,Dumbbell,Compound
+EX-0073,Hammer Strength D.Y.Row,Compound,Back,-,Bodyweight,Compound
+EX-0074,Hammer Strength Low Row,Compound,Back,-,Bodyweight,Compound
+EX-0075,Hammer Strength Row,Compound,Back,-,Bodyweight,Compound
+EX-0076,Hammer Strength Seated Row,Compound,Back,-,Bodyweight,Compound
+EX-0077,Hammer Strength Wide Row,Compound,Back,-,Bodyweight,Compound
+EX-0078,Heavy Deadlift,Compound,Back,-,Bodyweight,Compound
+EX-0079,Incline-Bench Dumbbell Row,Compound,Back,-,Dumbbell,Compound
+EX-0080,Iso-Lateral D.Y. Row,Compound,Back,-,Bodyweight,Compound
+EX-0081,Iso-Lateral Row Machine,Compound,Back,-,Machine,Compound
+EX-0082,Kettlebell Deadlift,Compound,Back,-,Kettlebell,Compound
+EX-0083,Lat Pulldown,Compound,Back,"Biceps, Shoulder",Cable,Compound
+EX-0084,Machine Row,Compound,Back,-,Machine,Compound
+EX-0085,Meadows Row,Compound,Back,-,Bodyweight,Compound
+EX-0086,Narrow Grip Pulldown,Compound,Back,-,Cable,Compound
+EX-0087,Narrow-Grip Chin Up,Compound,Back,-,Bodyweight,Compound
+EX-0088,Neutral-Grip Chin Up,Compound,Back,-,Bodyweight,Compound
+EX-0089,One Arm Rowing,Compound,Back,-,Bodyweight,Compound
+EX-0090,One Arm T-Bar Row,Compound,Back,Biceps,Bodyweight,Compound
+EX-0091,One-Arm Barbell Row,Compound,Back,-,Barbell,Compound
+EX-0092,One-Arm Cable Row,Compound,Back,-,Cable,Compound
+EX-0093,One-Arm Dumbbell Row,Compound,Back,-,Dumbbell,Compound
+EX-0094,One-Arm Floor Row,Compound,Back,-,Bodyweight,Compound
+EX-0095,One-Arm Machine Row,Compound,Back,-,Machine,Compound
+EX-0096,One-Arm Seated Cable Row,Compound,Back,-,Cable,Compound
+EX-0097,One-Arm Smith-Machine Row,Compound,Back,-,Machine,Compound
+EX-0098,Power-Grip Chin Up,Compound,Back,-,Bodyweight,Compound
+EX-0099,Pull-Up,Compound,Back,"Shoulder, Biceps, Abs",Bodyweight,Compound
+EX-0100,Reverse Barbell Row,Compound,Back,-,Barbell,Compound
+EX-0101,Reverse Barbell Row On Smith Machine,Compound,Back,-,Barbell,Compound
+EX-0102,Rowing,Compound,Back,-,Bodyweight,Compound
+EX-0103,Seated Cable Row,Compound,Back,"Biceps, Shoulder",Cable,Compound
+EX-0104,Seated Cable Row Narrow-Grip,Compound,Back,-,Cable,Compound
+EX-0105,Seated Cable Row UnderHand-Grip,Compound,Back,-,Cable,Compound
+EX-0106,Seated Cable Row Wide-Grip,Compound,Back,-,Cable,Compound
+EX-0107,Seated Dumbbell Row,Compound,Back,-,Dumbbell,Compound
+EX-0108,Standing Low-Cable Row,Compound,Back,-,Cable,Compound
+EX-0109,Supported T-Bar Row,Compound,Back,-,Bodyweight,Compound
+EX-0110,Supported Two Arms Dumbbell Row,Compound,Back,-,Dumbbell,Compound
+EX-0111,T-Bar Row,Compound,Back,-,Bodyweight,Compound
+EX-0112,T-Bar Row with Barbell,Compound,Back,-,Barbell,Compound
+EX-0113,T-Bar Row with Close-Grip,Compound,Back,-,Bodyweight,Compound
+EX-0114,Wide-Grip Chin Up,Compound,Back,-,Bodyweight,Compound
+EX-0115,Back Extensions,Isolation,Back,-,Bodyweight,Isolation
+EX-0116,Close-Reverse-Grip Front Lat Pulldown,Isolation,Back,-,Cable,Isolation
+EX-0117,Crunch Pulldown,Isolation,Back,-,Cable,Isolation
+EX-0118,Flex Lewis's Back Extension,Isolation,Back,-,Bodyweight,Isolation
+EX-0119,Good Morining with Barbell,Isolation,Back,-,Barbell,Isolation
+EX-0120,Good Morning with Dumbbells,Isolation,Back,-,Dumbbell,Isolation
+EX-0121,Hammer Strength Pullover,Isolation,Back,-,Machine,Isolation
+EX-0122,Hammer Strength with Reverse Grip,Isolation,Back,-,Bodyweight,Isolation
+EX-0123,Heavy Dead Lift,Isolation,Back,-,Bodyweight,Isolation
+EX-0124,Hyperextensions,Isolation,Back,-,Bodyweight,Isolation
+EX-0125,Hyperextensions with Weight,Isolation,Back,-,Bodyweight,Isolation
+EX-0126,Incline Pulldown,Isolation,Back,-,Cable,Isolation
+EX-0127,Kettlebell Sumo Pull,Isolation,Back,-,Kettlebell,Isolation
+EX-0128,Lat Pulldown with Dual Handles,Isolation,Back,-,Cable,Isolation
+EX-0129,Lying Torso Raise,Isolation,Back,-,Bodyweight,Isolation
+EX-0130,Nautilus Pullover,Isolation,Back,-,Machine,Isolation
+EX-0131,One-Arm Hammer Strength Pulldown,Isolation,Back,-,Cable,Isolation
+EX-0132,One-Arm Pulldown,Isolation,Back,-,Cable,Isolation
+EX-0133,One-Arm Straight-Arm Pulldown,Isolation,Back,-,Cable,Isolation
+EX-0134,Pulldown,Isolation,Back,-,Cable,Isolation
+EX-0135,Pulldown to Behind the Neck,Isolation,Back,-,Cable,Isolation
+EX-0136,Pulldown to Front,Isolation,Back,-,Cable,Isolation
+EX-0137,Pulldown with V-Bar,Isolation,Back,-,Cable,Isolation
+EX-0138,Rack Pull,Isolation,Back,-,Bodyweight,Isolation
+EX-0139,Reverse Hyperextension,Isolation,Back,-,Bodyweight,Isolation
+EX-0140,Rope Pullovers,Isolation,Back,-,Machine,Isolation
+EX-0141,Straight Arm Pulldown,Isolation,Back,-,Cable,Isolation
+EX-0142,Straight Arm Pulldown with Rope,Isolation,Back,-,Cable,Isolation
+EX-0143,Underhand on a Hammer Strength machine,Isolation,Back,-,Machine,Isolation
+EX-0144,Wide Grip Neutral Pulldown,Isolation,Back,-,Cable,Isolation
+EX-0145,Wide-Grip Pulldown,Isolation,Back,-,Cable,Isolation
+EX-0146,Close-Grip Chinup,Compound,Biceps,"Back, Forearms",Bodyweight,Compound
+EX-0147,3 Part Curls,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0148,90 Degree Preacher Barbell Curl,Isolation,Biceps,-,Barbell,Isolation
+EX-0149,Alternating Dumbbell Curl - Standing,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0150,Alternating Dumbbell Curls,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0151,Alternating Dumbbell Hammer Curl - Standing,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0152,Alternating Incline Dumbbell Curls,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0153,Barbell Curls,Isolation,Biceps,-,Barbell,Isolation
+EX-0154,Barbell Preacher Curls,Isolation,Biceps,-,Barbell,Isolation
+EX-0155,Behind-the-Back One-Arm Cable Curl,Isolation,Biceps,-,Cable,Isolation
+EX-0156,Bent Over Barbell Curls,Isolation,Biceps,-,Barbell,Isolation
+EX-0157,Bent Over Concentration Curl,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0158,Cable Concentration Curl,Isolation,Biceps,-,Cable,Isolation
+EX-0159,Cable Rope Curls,Isolation,Biceps,-,Cable,Isolation
+EX-0160,Close Grip Barbell Curls,Isolation,Biceps,-,Barbell,Isolation
+EX-0161,Close Grip Chin Ups for Biceps,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0162,Concentration Curl,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0163,Concentration Curl with Free Weight,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0164,Cross-body Dumbbell Hammer Curls,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0165,Curls,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0166,Drag Curl,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0167,Dumbbell Concentration Curl,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0168,Dumbbell Curls,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0169,Dumbbell Preacher Curls,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0170,EZ Bar Curl,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0171,EZ Bar Preacher Curl,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0172,Hammer Curls,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0173,High Cable Concentrated Curls,Isolation,Biceps,-,Cable,Isolation
+EX-0174,Incline Bench One - Arm Preacher Curl,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0175,Incline Dumbbell Curl,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0176,Incline Hammer Curls,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0177,Incline Inner Biceps Curl,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0178,Lying Down Dumbbell Supination Curl,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0179,Machine Preacher Curl,Isolation,Biceps,-,Machine,Isolation
+EX-0180,Preacher Curl,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0181,Prone Incline Barbell Curl,Isolation,Biceps,-,Barbell,Isolation
+EX-0182,Reverse Barbell Curl,Isolation,Biceps,-,Barbell,Isolation
+EX-0183,Rope Hammer Curls by One Arm,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0184,Screw Curls,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0185,Seated Alternate Dumbbell Curl,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0186,Seated Alternate Incline Dumbbell Curl,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0187,Seated Cable Concentration Curl,Isolation,Biceps,-,Cable,Isolation
+EX-0188,Seated Cable Curl,Isolation,Biceps,-,Cable,Isolation
+EX-0189,Seated Dumbbell Curls,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0190,Seated EZ-bar Curls,Isolation,Biceps,-,Barbell,Isolation
+EX-0191,Seated Hammer Curls,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0192,Seated Overhead EZ-bar Extensions,Isolation,Biceps,-,Barbell,Isolation
+EX-0193,Single Arm Cable Curl,Isolation,Biceps,-,Cable,Isolation
+EX-0194,Single Arm Cable Preacher Curl,Isolation,Biceps,-,Cable,Isolation
+EX-0195,Single Arm Dumbbell Curl,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0196,Single Arm Dumbbell Preacher Curl,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0197,Single Arm Preacher Hammer Curl,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0198,Standing Alternating Dumbbell Curl,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0199,Standing Barbell Curl,Isolation,Biceps,-,Barbell,Isolation
+EX-0200,Standing Cable Curl,Isolation,Biceps,-,Cable,Isolation
+EX-0201,Standing Concentration Curls,Isolation,Biceps,-,Bodyweight,Isolation
+EX-0202,Standing Dumbbell Curls,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0203,Standing EZ-Bar Curl,Isolation,Biceps,-,Barbell,Isolation
+EX-0204,Standing High Pulley Cable Curls with Straight Handle,Isolation,Biceps,-,Cable,Isolation
+EX-0205,Support Barbell Curl,Isolation,Biceps,-,Barbell,Isolation
+EX-0206,Two Arm Dumbbell Preacher Curl,Isolation,Biceps,-,Dumbbell,Isolation
+EX-0207,Wide Grip Barbell Curl,Isolation,Biceps,-,Barbell,Isolation
+EX-0208,Wide Grip Barbell Scott Curl,Isolation,Biceps,-,Barbell,Isolation
+EX-0209,Barbell Bench Press,Compound,Chest,"Shoulder, Triceps",Barbell,Compound
+EX-0210,Bench Press,Compound,Chest,"Shoulder, Triceps",Bodyweight,Compound
+EX-0211,Chest Busters-incline dumbbell presses,Compound,Chest,-,Dumbbell,Compound
+EX-0212,Chest Press with the foot pad on an assisted pullup/dip machine,Compound,Chest,-,Machine,Compound
+EX-0213,Close Grip Bench Presses For Chest,Compound,Chest,-,Bodyweight,Compound
+EX-0214,Close-Grip Incline Bench Presses,Compound,Chest,-,Bodyweight,Compound
+EX-0215,Decline Barbell Bench Press,Compound,Chest,"Triceps, Shoulder",Barbell,Compound
+EX-0216,Decline Bench Press,Compound,Chest,-,Bodyweight,Compound
+EX-0217,Decline Dumbbell Bench Press,Compound,Chest,"Triceps, Shoulder",Dumbbell,Compound
+EX-0218,Decline Dumbbell Press,Compound,Chest,-,Dumbbell,Compound
+EX-0219,Dips for Chest,Compound,Chest,"Triceps, Shoulder",Bodyweight,Compound
+EX-0220,Dips with Chain,Compound,Chest,-,Bodyweight,Compound
+EX-0221,Dips with Machine,Compound,Chest,-,Machine,Compound
+EX-0222,Dips with Support Chair,Compound,Chest,-,Bodyweight,Compound
+EX-0223,Dips with Weight,Compound,Chest,-,Bodyweight,Compound
+EX-0224,Dumbbell Bench Press,Compound,Chest,"Shoulder, Triceps",Dumbbell,Compound
+EX-0225,Dumbbell Close Press,Compound,Chest,-,Dumbbell,Compound
+EX-0226,Dumbbell Flat Bench Press,Compound,Chest,-,Dumbbell,Compound
+EX-0227,Flat Bench Presses,Compound,Chest,-,Bodyweight,Compound
+EX-0228,Flat Hammer Press,Compound,Chest,-,Bodyweight,Compound
+EX-0229,Hammer Strength Bench Press,Compound,Chest,-,Bodyweight,Compound
+EX-0230,Hammer Strength Incline Bench Press,Compound,Chest,-,Bodyweight,Compound
+EX-0231,High Neck Press,Compound,Chest,-,Bodyweight,Compound
+EX-0232,Incline Barbell Bench Press,Compound,Chest,"Shoulder, Triceps",Barbell,Compound
+EX-0233,Incline Bench Press,Compound,Chest,-,Bodyweight,Compound
+EX-0234,Incline Chest Press,Compound,Chest,-,Bodyweight,Compound
+EX-0235,Incline Close Grip Bench Press,Compound,Chest,-,Bodyweight,Compound
+EX-0236,Incline Dumbbell Bench Press,Compound,Chest,"Shoulder, Triceps",Dumbbell,Compound
+EX-0237,Incline Machine Presses,Compound,Chest,-,Machine,Compound
+EX-0238,Incline Presses,Compound,Chest,-,Bodyweight,Compound
+EX-0239,Machine Chest Press,Compound,Chest,-,Machine,Compound
+EX-0240,Machine Incline Chest Press,Compound,Chest,-,Machine,Compound
+EX-0241,Push up Higher with Power Tower Dip Station Pull Up Bar,Compound,Chest,-,Bodyweight,Compound
+EX-0242,Push-Up,Compound,Chest,"Shoulder, Triceps, Abs",Bodyweight,Compound
+EX-0243,Reverse-Grip Bench Press,Compound,Chest,-,Bodyweight,Compound
+EX-0244,Smith Machine Flat Press,Compound,Chest,-,Machine,Compound
+EX-0245,Smith Machine Incline Press,Compound,Chest,-,Machine,Compound
+EX-0246,Vertical Bench Press Machine,Compound,Chest,-,Machine,Compound
+EX-0247,Weighted Dips,Compound,Chest,-,Bodyweight,Compound
+EX-0248,Cable Cross Overs Low-Pulley,Isolation,Chest,-,Cable,Isolation
+EX-0249,Cable Crossover,Isolation,Chest,-,Cable,Isolation
+EX-0250,Close-Grip Pushup On Bar,Isolation,Chest,-,Bodyweight,Isolation
+EX-0251,Close-Hand Push-Up,Isolation,Chest,-,Bodyweight,Isolation
+EX-0252,Decline Flyes,Isolation,Chest,-,Bodyweight,Isolation
+EX-0253,Decline Push-Up,Isolation,Chest,-,Bodyweight,Isolation
+EX-0254,Dumbbell Flyes-Bridge Position,Isolation,Chest,-,Dumbbell,Isolation
+EX-0255,Dumbbell Pullover,Isolation,Chest,-,Dumbbell,Isolation
+EX-0256,Dumbbells Flyes,Isolation,Chest,-,Dumbbell,Isolation
+EX-0257,Flat Bench Cable Flyes,Isolation,Chest,-,Cable,Isolation
+EX-0258,Hammer Strength Pull Overs,Isolation,Chest,-,Bodyweight,Isolation
+EX-0259,Incline Bench Cable Flyes,Isolation,Chest,-,Cable,Isolation
+EX-0260,Incline Dumbbell Flyes,Isolation,Chest,-,Dumbbell,Isolation
+EX-0261,Incline Push-Ups,Isolation,Chest,-,Bodyweight,Isolation
+EX-0262,Low Cable Cross-Overs,Isolation,Chest,-,Cable,Isolation
+EX-0263,Machine Flyes,Isolation,Chest,-,Machine,Isolation
+EX-0264,Nautilus Plate Loaded Pullover,Isolation,Chest,-,Machine,Isolation
+EX-0265,Nautilus Pull Overs,Isolation,Chest,-,Bodyweight,Isolation
+EX-0266,One-Arm Cross-Over,Isolation,Chest,-,Bodyweight,Isolation
+EX-0267,Pec Deck,Isolation,Chest,-,Machine,Isolation
+EX-0268,Pullover,Isolation,Chest,-,Machine,Isolation
+EX-0269,Pullover Machine,Isolation,Chest,-,Machine,Isolation
+EX-0270,Push up,Isolation,Chest,-,Bodyweight,Isolation
+EX-0271,Push up on parallel bars,Isolation,Chest,-,Bodyweight,Isolation
+EX-0272,Push up with Bar,Isolation,Chest,-,Bodyweight,Isolation
+EX-0273,Single Arm Cable Crossovers,Isolation,Chest,-,Cable,Isolation
+EX-0274,Stretch Pushup,Isolation,Chest,-,Bodyweight,Isolation
+EX-0275,Weight Push Up,Isolation,Chest,-,Bodyweight,Isolation
+EX-0276,Barbell Squat,Compound,Legs,"Abs, Back",Barbell,Compound
+EX-0277,Barbell Stiff-Leg Deadlift,Compound,Legs,-,Barbell,Compound
+EX-0278,Bulgarian Split Squat,Compound,Legs,Abs,Bodyweight,Compound
+EX-0279,Calf Press,Compound,Legs,-,Bodyweight,Compound
+EX-0280,Calf Press on Leg Press Machine,Compound,Legs,-,Machine,Compound
+EX-0281,Dumbbell 45-Degree Lunge,Compound,Legs,-,Dumbbell,Compound
+EX-0282,Dumbbell Lunge,Compound,Legs,-,Dumbbell,Compound
+EX-0283,Dumbbell Squat,Compound,Legs,-,Dumbbell,Compound
+EX-0284,Dumbbell Stepping Lunge,Compound,Legs,-,Dumbbell,Compound
+EX-0285,Dumbbell Stiff-Leg Deadlift,Compound,Legs,-,Dumbbell,Compound
+EX-0286,Front Squat,Compound,Legs,Abs,Bodyweight,Compound
+EX-0287,Hack Squat,Compound,Legs,-,Bodyweight,Compound
+EX-0288,Hack Squat with Barbell,Compound,Legs,-,Barbell,Compound
+EX-0289,Hack Squat with Machine,Compound,Legs,-,Machine,Compound
+EX-0290,Hack Squat with Reverse Stance,Compound,Legs,-,Bodyweight,Compound
+EX-0291,Half Front Squat,Compound,Legs,-,Bodyweight,Compound
+EX-0292,Half Squat,Compound,Legs,-,Bodyweight,Compound
+EX-0293,Hand on Bench Squat,Compound,Legs,-,Bodyweight,Compound
+EX-0294,Horizontal Leg Press,Compound,Legs,-,Bodyweight,Compound
+EX-0295,Jefferson Squat,Compound,Legs,-,Bodyweight,Compound
+EX-0296,Leg Press,Compound,Legs,-,Bodyweight,Compound
+EX-0297,Lunge,Compound,Legs,-,Bodyweight,Compound
+EX-0298,One Legged Sideways Hack Squat,Compound,Legs,-,Bodyweight,Compound
+EX-0299,One Legged on Nautilus Duo Squat Machine,Compound,Legs,-,Machine,Compound
+EX-0300,Parking Lot Lunges,Compound,Legs,-,Bodyweight,Compound
+EX-0301,Reverse Lunge,Compound,Legs,-,Bodyweight,Compound
+EX-0302,Romanian Deadlift,Compound,Legs,Back,Bodyweight,Compound
+EX-0303,Side Lunge with Barbell,Compound,Legs,-,Barbell,Compound
+EX-0304,Side Lunge with Dumbbell,Compound,Legs,-,Dumbbell,Compound
+EX-0305,Single Leg Dumbbell Squat,Compound,Legs,-,Dumbbell,Compound
+EX-0306,Single Leg Press,Compound,Legs,-,Bodyweight,Compound
+EX-0307,Sissy Squat,Compound,Legs,-,Bodyweight,Compound
+EX-0308,Sissy Squat with Bodyweight,Compound,Legs,-,Bodyweight,Compound
+EX-0309,Sissy Squat with Sissy Squat Station,Compound,Legs,-,Bodyweight,Compound
+EX-0310,Sissy Squat with Weight Plate,Compound,Legs,-,Bodyweight,Compound
+EX-0311,Smith Machine Front Squat,Compound,Legs,-,Machine,Compound
+EX-0312,Smith Machine Lunge,Compound,Legs,-,Machine,Compound
+EX-0313,Smith Machine Squat,Compound,Legs,-,Machine,Compound
+EX-0314,Split Squat with Dumbbell,Compound,Legs,-,Dumbbell,Compound
+EX-0315,Squat,Compound,Legs,-,Bodyweight,Compound
+EX-0316,Squat Box Jump,Compound,Legs,-,Bodyweight,Compound
+EX-0317,Squat with Barbell,Compound,Legs,-,Barbell,Compound
+EX-0318,Squat with Narrow Stance,Compound,Legs,-,Bodyweight,Compound
+EX-0319,Squat with Wide Stance,Compound,Legs,-,Bodyweight,Compound
+EX-0320,Standing Single Leg Curl with Home Gym Weight Bench Press,Compound,Legs,-,Bodyweight,Compound
+EX-0321,Stiff legged Deadlifts,Compound,Legs,-,Bodyweight,Compound
+EX-0322,Sumo Squat,Compound,Legs,-,Bodyweight,Compound
+EX-0323,Vertical Leg Press,Compound,Legs,-,Bodyweight,Compound
+EX-0324,Walking Barbell Lunge,Compound,Legs,-,Barbell,Compound
+EX-0325,Walking Dumbbell Lunge,Compound,Legs,-,Dumbbell,Compound
+EX-0326,Walking Lunge,Compound,Legs,-,Bodyweight,Compound
+EX-0327,Ankle Flexion,Isolation,Legs,-,Bodyweight,Isolation
+EX-0328,Butt Blaster,Isolation,Legs,-,Bodyweight,Isolation
+EX-0329,Calf Raise,Isolation,Legs,-,Bodyweight,Isolation
+EX-0330,Calf Slide Machine,Isolation,Legs,-,Machine,Isolation
+EX-0331,Donkey Calf Raise,Isolation,Legs,-,Bodyweight,Isolation
+EX-0332,Donkey Calf Raise with Machine,Isolation,Legs,-,Machine,Isolation
+EX-0333,Donkey Calf Raises,Isolation,Legs,-,Bodyweight,Isolation
+EX-0334,Dorsiflexon,Isolation,Legs,-,Bodyweight,Isolation
+EX-0335,Dumbbell Tibialis Raise,Isolation,Legs,-,Dumbbell,Isolation
+EX-0336,Dumbbell Unilateral Standing Calf Raise,Isolation,Legs,-,Dumbbell,Isolation
+EX-0337,Glute Ham Raise,Isolation,Legs,-,Bodyweight,Isolation
+EX-0338,Glute Kickback Machine,Isolation,Legs,-,Machine,Isolation
+EX-0339,Glute Medius Machine,Isolation,Legs,-,Machine,Isolation
+EX-0340,Good Morning with Barbell,Isolation,Legs,-,Barbell,Isolation
+EX-0341,Good Morning with a Dumbbell,Isolation,Legs,-,Dumbbell,Isolation
+EX-0342,Hip Abduction with Machine,Isolation,Legs,-,Machine,Isolation
+EX-0343,Hip Adduction with Machine,Isolation,Legs,-,Machine,Isolation
+EX-0344,Inclined Lying Leg Curls,Isolation,Legs,-,Bodyweight,Isolation
+EX-0345,Kneeling Leg Curl,Isolation,Legs,-,Bodyweight,Isolation
+EX-0346,Leg Curl,Isolation,Legs,-,Bodyweight,Isolation
+EX-0347,Leg Extension,Isolation,Legs,-,Bodyweight,Isolation
+EX-0348,Leg extensions-toes down,Isolation,Legs,-,Bodyweight,Isolation
+EX-0349,Leg extensions-toes up,Isolation,Legs,-,Bodyweight,Isolation
+EX-0350,Lying Leg Curl,Isolation,Legs,-,Bodyweight,Isolation
+EX-0351,Lying Leg Curl Single Leg,Isolation,Legs,-,Bodyweight,Isolation
+EX-0352,Lying Leg Curl with a Dumbbell,Isolation,Legs,-,Dumbbell,Isolation
+EX-0353,Machine Seated Calf Raise,Isolation,Legs,-,Machine,Isolation
+EX-0354,Machine Standing Single Leg Calf Raise,Isolation,Legs,-,Machine,Isolation
+EX-0355,Reverse Calf Raises,Isolation,Legs,-,Bodyweight,Isolation
+EX-0356,Rotary Calf Machine,Isolation,Legs,-,Machine,Isolation
+EX-0357,Seated Barbell Calf Raise,Isolation,Legs,-,Barbell,Isolation
+EX-0358,Seated Calf Raise,Isolation,Legs,-,Bodyweight,Isolation
+EX-0359,Seated Calf Raise with Weights,Isolation,Legs,-,Bodyweight,Isolation
+EX-0360,Seated Dumbbell Calf Raise,Isolation,Legs,-,Dumbbell,Isolation
+EX-0361,Seated Hip Abduction Machine,Isolation,Legs,-,Machine,Isolation
+EX-0362,Seated Hip Adduction Machine,Isolation,Legs,-,Machine,Isolation
+EX-0363,Seated Leg Curl,Isolation,Legs,-,Bodyweight,Isolation
+EX-0364,Single Leg Curl,Isolation,Legs,-,Bodyweight,Isolation
+EX-0365,Single Leg Dumbbell Calf Raise,Isolation,Legs,-,Dumbbell,Isolation
+EX-0366,Single Leg Extension,Isolation,Legs,-,Bodyweight,Isolation
+EX-0367,Single Leg Lying Leg Curl,Isolation,Legs,-,Bodyweight,Isolation
+EX-0368,Single leg Seated Calf Raise,Isolation,Legs,-,Bodyweight,Isolation
+EX-0369,Smith Machine Calf Raise,Isolation,Legs,-,Machine,Isolation
+EX-0370,Standing Barbell Calf Raise,Isolation,Legs,-,Barbell,Isolation
+EX-0371,Standing Calf Raise,Isolation,Legs,-,Bodyweight,Isolation
+EX-0372,Standing Hip Abduction,Isolation,Legs,-,Bodyweight,Isolation
+EX-0373,Standing Hip Adduction,Isolation,Legs,-,Bodyweight,Isolation
+EX-0374,Standing Machine Calf Raise,Isolation,Legs,-,Machine,Isolation
+EX-0375,Standing One Leg Calf Raise with Dumbbell,Isolation,Legs,-,Dumbbell,Isolation
+EX-0376,Standing Single Leg Curl,Isolation,Legs,-,Bodyweight,Isolation
+EX-0377,Step Ups,Isolation,Legs,-,Bodyweight,Isolation
+EX-0378,Step Ups with Barbell,Isolation,Legs,-,Barbell,Isolation
+EX-0379,Step Ups with Dumbbell,Isolation,Legs,-,Dumbbell,Isolation
+EX-0380,Tibialis Raise on Hanging Bar,Isolation,Legs,-,Bodyweight,Isolation
+EX-0381,Tibialis Seated Raise without Weight,Isolation,Legs,-,Bodyweight,Isolation
+EX-0382,Toe Raise On Step,Isolation,Legs,-,Bodyweight,Isolation
+EX-0383,Walking Calf Raise,Isolation,Legs,-,Bodyweight,Isolation
+EX-0384,on Decline Bench with Barbell,Isolation,Legs,-,Barbell,Isolation
+EX-0385,on Decline Bench with Dumbbell,Isolation,Legs,-,Dumbbell,Isolation
+EX-0386,Kettlebell Swing,Compound,Other,"Legs, Back, Shoulder",Kettlebell,Compound
+EX-0387,Barbell Wrist Curls,Isolation,Other,-,Barbell,Isolation
+EX-0388,Behind-The-Back Wrist Curls,Isolation,Other,-,Bodyweight,Isolation
+EX-0389,Dumbbell One - Arm Wrist Curls,Isolation,Other,-,Dumbbell,Isolation
+EX-0390,Head Lift,Isolation,Other,-,Bodyweight,Isolation
+EX-0391,Lateral Head Raise,Isolation,Other,-,Bodyweight,Isolation
+EX-0392,Lateral Neck Flexion On 4 Way Neck Machine,Isolation,Other,-,Machine,Isolation
+EX-0393,Lateral Raise,Isolation,Other,-,Bodyweight,Isolation
+EX-0394,Lying Neck Flexion,Isolation,Other,-,Bodyweight,Isolation
+EX-0395,Lying Side Lateral,Isolation,Other,-,Bodyweight,Isolation
+EX-0396,Neck Extensions On 4 Way Neck Machine,Isolation,Other,-,Machine,Isolation
+EX-0397,One Arm Bent-Over Lateral Raise,Isolation,Other,-,Bodyweight,Isolation
+EX-0398,One Arm Rear Delts on Cable Station,Isolation,Other,-,Cable,Isolation
+EX-0399,One Arm Side Lateral Raise,Isolation,Other,-,Bodyweight,Isolation
+EX-0400,One-Arm Bent-Over Cable Lateral Raise,Isolation,Other,-,Cable,Isolation
+EX-0401,Overhead Cable Flye,Isolation,Other,-,Cable,Isolation
+EX-0402,Overhead Dumbbell Lateral,Isolation,Other,-,Dumbbell,Isolation
+EX-0403,Prone Incline Front Barbell Raise - shoulder-width grip,Isolation,Other,-,Barbell,Isolation
+EX-0404,Question mark raise,Isolation,Other,-,Bodyweight,Isolation
+EX-0405,Rear Delt Machine,Isolation,Other,-,Machine,Isolation
+EX-0406,Rear Lateral Raises,Isolation,Other,-,Bodyweight,Isolation
+EX-0407,Rear Lateral Raises with Dumbbells,Isolation,Other,-,Dumbbell,Isolation
+EX-0408,Rear Raises,Isolation,Other,-,Bodyweight,Isolation
+EX-0409,Reverse Pec Deck,Isolation,Other,-,Machine,Isolation
+EX-0410,Reverse Wrist Curl,Isolation,Other,-,Bodyweight,Isolation
+EX-0411,Reverse Wrist Curls with Barbell,Isolation,Other,-,Barbell,Isolation
+EX-0412,Reverse Wrist Curls with Dumbbell,Isolation,Other,-,Dumbbell,Isolation
+EX-0413,Reverse-Grip Front Press,Isolation,Other,-,Bodyweight,Isolation
+EX-0414,Seated Bent Over Rear Delt Raise,Isolation,Other,-,Bodyweight,Isolation
+EX-0415,Seated Side Lateral Raise,Isolation,Other,-,Bodyweight,Isolation
+EX-0416,Side Lateral Raise,Isolation,Other,-,Bodyweight,Isolation
+EX-0417,Side Lateral Raise with Cable,Isolation,Other,-,Cable,Isolation
+EX-0418,Side Lateral Raise with Dumbbell,Isolation,Other,-,Dumbbell,Isolation
+EX-0419,Smith Machine Neck Extension,Isolation,Other,-,Machine,Isolation
+EX-0420,Standing Side Lateral Raise with Dumbbells,Isolation,Other,-,Dumbbell,Isolation
+EX-0421,Steering Wheel Raise,Isolation,Other,-,Bodyweight,Isolation
+EX-0422,Supination-Pronation,Isolation,Other,-,Bodyweight,Isolation
+EX-0423,Wrist Curl,Isolation,Other,-,Bodyweight,Isolation
+EX-0424,Arnold Dumbbell Press,Compound,Shoulder,Triceps,Dumbbell,Compound
+EX-0425,Behind The Neck Barbell Press - Standing,Compound,Shoulder,-,Barbell,Compound
+EX-0426,Behind the neck press,Compound,Shoulder,-,Bodyweight,Compound
+EX-0427,Clean and Press,Compound,Shoulder,-,Bodyweight,Compound
+EX-0428,Hammer Strength Shoulder Press,Compound,Shoulder,-,Bodyweight,Compound
+EX-0429,Iso-Lateral Shoulder Press,Compound,Shoulder,-,Bodyweight,Compound
+EX-0430,Kneeling Shoulder Press,Compound,Shoulder,-,Bodyweight,Compound
+EX-0431,Lying Upright Row,Compound,Shoulder,-,Bodyweight,Compound
+EX-0432,Military Press - Standing,Compound,Shoulder,"Triceps, Chest, Abs",Bodyweight,Compound
+EX-0433,Reverse Grip Front Press,Compound,Shoulder,-,Bodyweight,Compound
+EX-0434,Seated Dumbbell Overhead Press,Compound,Shoulder,Triceps,Dumbbell,Compound
+EX-0435,Seated Dumbbell Shrugs / Row Combo,Compound,Shoulder,-,Dumbbell,Compound
+EX-0436,Seated Military Press,Compound,Shoulder,-,Bodyweight,Compound
+EX-0437,Seated Press Behind Neck,Compound,Shoulder,-,Bodyweight,Compound
+EX-0438,Seated Shoulder Press with Dumbbells - Palms faching inward,Compound,Shoulder,-,Dumbbell,Compound
+EX-0439,Seated Shoulder Press with Machine - Palms faching inward,Compound,Shoulder,-,Machine,Compound
+EX-0440,Seated Smith Machine Press,Compound,Shoulder,-,Machine,Compound
+EX-0441,Shoulder Press,Compound,Shoulder,-,Bodyweight,Compound
+EX-0442,Shoulder Press Machine,Compound,Shoulder,-,Machine,Compound
+EX-0443,Shoulder Press to The Front,Compound,Shoulder,-,Bodyweight,Compound
+EX-0444,Shoulder Press with Plate Loadded Machine,Compound,Shoulder,-,Machine,Compound
+EX-0445,Smith Machine Military Press from Front,Compound,Shoulder,-,Machine,Compound
+EX-0446,Smith Machine Shoulder Press,Compound,Shoulder,-,Machine,Compound
+EX-0447,Smith machine behind the neck press,Compound,Shoulder,-,Machine,Compound
+EX-0448,Standing Behind The Neck Press,Compound,Shoulder,-,Bodyweight,Compound
+EX-0449,Standing Dumbbell Overhead Press,Compound,Shoulder,-,Dumbbell,Compound
+EX-0450,Upright Row,Compound,Shoulder,-,Bodyweight,Compound
+EX-0451,Upright Row Narrow Grip,Compound,Shoulder,-,Bodyweight,Compound
+EX-0452,Upright Row Wide Grip,Compound,Shoulder,-,Bodyweight,Compound
+EX-0453,Upright Row on Cable Station,Compound,Shoulder,-,Cable,Compound
+EX-0454,Upright Row with Barbell with Close Grip,Compound,Shoulder,-,Barbell,Compound
+EX-0455,Upright Row with Dumbbells,Compound,Shoulder,-,Dumbbell,Compound
+EX-0456,Upright Rows with Smith Machine,Compound,Shoulder,-,Machine,Compound
+EX-0457,Alternating Dumbbell Front Raise,Isolation,Shoulder,-,Dumbbell,Isolation
+EX-0458,Band Bent-Over Lateral Raise,Isolation,Shoulder,-,Resistance Band,Isolation
+EX-0459,Barbell Front Raise,Isolation,Shoulder,-,Barbell,Isolation
+EX-0460,Barbell Shrugs,Isolation,Shoulder,-,Barbell,Isolation
+EX-0461,Behind Back Shrugs,Isolation,Shoulder,-,Bodyweight,Isolation
+EX-0462,Behind Back Shrugs on a Smith Machine,Isolation,Shoulder,-,Machine,Isolation
+EX-0463,Bench Shrugs,Isolation,Shoulder,-,Bodyweight,Isolation
+EX-0464,Bent arm lateral raises with dumbbells,Isolation,Shoulder,-,Dumbbell,Isolation
+EX-0465,Bent-Over Cable Lateral Raise,Isolation,Shoulder,-,Cable,Isolation
+EX-0466,Bent-Over Lateral Raise,Isolation,Shoulder,-,Bodyweight,Isolation
+EX-0467,Cable Front Raise,Isolation,Shoulder,-,Cable,Isolation
+EX-0468,Cable Shrugs on Freemotion Machine,Isolation,Shoulder,-,Cable,Isolation
+EX-0469,Deltoid Raise,Isolation,Shoulder,-,Bodyweight,Isolation
+EX-0470,Dumbbell Posterior Raise,Isolation,Shoulder,-,Dumbbell,Isolation
+EX-0471,Dumbbell Shrugs,Isolation,Shoulder,-,Dumbbell,Isolation
+EX-0472,Front Raise,Isolation,Shoulder,-,Bodyweight,Isolation
+EX-0473,Front Raise with EZ-Bar and Underhand Grip,Isolation,Shoulder,-,Barbell,Isolation
+EX-0474,Front Raise with Lat-Machine Bar on Cable Station,Isolation,Shoulder,-,Cable,Isolation
+EX-0475,Hammer Strength plate loaded shrugs machine,Isolation,Shoulder,-,Machine,Isolation
+EX-0476,Incline Front Raise with Barbell,Isolation,Shoulder,-,Barbell,Isolation
+EX-0477,Incline Prone Single Arm Dumbbell Front Raise,Isolation,Shoulder,-,Dumbbell,Isolation
+EX-0478,Incline Shrugs,Isolation,Shoulder,-,Bodyweight,Isolation
+EX-0479,Incline Side Lateral Raise,Isolation,Shoulder,-,Bodyweight,Isolation
+EX-0480,Kettlebell Thrusters,Isolation,Shoulder,-,Kettlebell,Isolation
+EX-0481,Machine Shrugs,Isolation,Shoulder,-,Machine,Isolation
+EX-0482,One Arm Shrugs,Isolation,Shoulder,-,Bodyweight,Isolation
+EX-0483,Pec Deck Lat Contraction,Isolation,Shoulder,-,Machine,Isolation
+EX-0484,Seated Dumbbell Shrugs,Isolation,Shoulder,-,Dumbbell,Isolation
+EX-0485,Shrugs,Isolation,Shoulder,-,Bodyweight,Isolation
+EX-0486,Close Grip Bench Press,Compound,Triceps,"Chest, Shoulder",Bodyweight,Compound
+EX-0487,Behind - The - Back Triceps Extension,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0488,Bench Dips,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0489,Cable Kickback,Isolation,Triceps,-,Cable,Isolation
+EX-0490,Cable Tricep Extensions,Isolation,Triceps,-,Cable,Isolation
+EX-0491,Close - Grip Pushup On Bar,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0492,Decline Bench EZ Bar Triceps Extension,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0493,Decline Dumbbell Skull-crushers,Isolation,Triceps,-,Dumbbell,Isolation
+EX-0494,Diamond Press up,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0495,Dip for Triceps,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0496,Dip with Machine,Isolation,Triceps,-,Machine,Isolation
+EX-0497,Dip with Weight,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0498,Dips Behind the Back,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0499,Dumbbell Kickback,Isolation,Triceps,-,Dumbbell,Isolation
+EX-0500,E-Z Bar Overhead Tricep Extension,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0501,EZ-bar Skull-crushers on Flat Bench,Isolation,Triceps,-,Barbell,Isolation
+EX-0502,Extension,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0503,Hammer Strength Dip Press,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0504,Incline Overhead Dumbbell Extension,Isolation,Triceps,-,Dumbbell,Isolation
+EX-0505,Incline Rope Extensions,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0506,Incline Two-arm Overhead EZ-bar Extension,Isolation,Triceps,-,Barbell,Isolation
+EX-0507,Lying Cross Face Triceps Extensions,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0508,Lying Dumbbell Extensions,Isolation,Triceps,-,Dumbbell,Isolation
+EX-0509,Lying EZ-Bar Triceps Extensions,Isolation,Triceps,-,Barbell,Isolation
+EX-0510,Lying EZ-Bar Triceps Kick Backs,Isolation,Triceps,-,Barbell,Isolation
+EX-0511,Lying Triceps Extensions,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0512,Nautilus Triceps Extensions,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0513,One Arm Kettlebell Kick Back,Isolation,Triceps,-,Kettlebell,Isolation
+EX-0514,One Arm Lying Dumbbell Extension,Isolation,Triceps,-,Dumbbell,Isolation
+EX-0515,One Arm Reverse Grip Triceps Pushdown,Isolation,Triceps,-,Cable,Isolation
+EX-0516,Overhead Cable Extensions,Isolation,Triceps,-,Cable,Isolation
+EX-0517,Overhead Dumbbell Extension,Isolation,Triceps,-,Dumbbell,Isolation
+EX-0518,Overhead One - Arm Dumbbell Extension,Isolation,Triceps,-,Dumbbell,Isolation
+EX-0519,Press Down,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0520,Press Down with Bar,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0521,Press Down with Rope,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0522,Press Down with V Bar,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0523,Pullover and Press,Isolation,Triceps,-,Machine,Isolation
+EX-0524,Reverse Grip Pressdown,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0525,Reverse Grip Triceps Pushdown,Isolation,Triceps,-,Cable,Isolation
+EX-0526,Rope Overhead Triceps Extension,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0527,Seated Cable Press with Rope,Isolation,Triceps,-,Cable,Isolation
+EX-0528,Seated Press Machine,Isolation,Triceps,-,Machine,Isolation
+EX-0529,Seated Triceps Presses,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0530,Seated Two-Arms Kickback,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0531,Standing Two-Arms Kickback,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0532,Triceps Extension Machine,Isolation,Triceps,-,Machine,Isolation
+EX-0533,Triceps Extension with Cable,Isolation,Triceps,-,Cable,Isolation
+EX-0534,Triceps Extension with Rope,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0535,Two-Arms Dumbbell Kickback,Isolation,Triceps,-,Dumbbell,Isolation
+EX-0536,Weighted Bench Dips,Isolation,Triceps,-,Bodyweight,Isolation
+EX-0537,Weighted Dips for Triceps,Isolation,Triceps,-,Bodyweight,Isolation
